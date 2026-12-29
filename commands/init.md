@@ -1,7 +1,12 @@
 ---
 description: Set up the Tailwind design system and component conventions in this React/Next.js project
 argument-hint: "[primary color hex, e.g. #0b44ae] [--force] [--dry-run]"
-allowed-tools: ["Bash(node ${CLAUDE_PLUGIN_ROOT}/scripts/setup.mjs:*)", "Read", "Edit", "Glob", "Grep"]
+allowed-tools:
+  - Bash(node "${CLAUDE_PLUGIN_ROOT}/scripts/setup.mjs" *)
+  - Read
+  - Edit
+  - Glob
+  - Grep
 ---
 
 # tw-design-system init
